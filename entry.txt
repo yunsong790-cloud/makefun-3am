@@ -1,0 +1,1 @@
+chore: rewired auth at 3am; deleted 400 lines, added a state machine found in a dream; tests pass; deployment is a sleepover now.
